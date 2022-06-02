@@ -61,6 +61,6 @@ design a semi-automatic Machine which mops the floor and is portable, user frien
 |4|Machine should be controlled by remote|
 
 ## problem defination version 1.3:-
-Design a semi-automatic machine  
+Design a semi-automatic floor cleaning machine which is portable and user friendly.it should be upto 10-12 inches length ,8-9 inches height,it should work for min 30-45 minutes, the budget should not exceed 3500. 
  
 
