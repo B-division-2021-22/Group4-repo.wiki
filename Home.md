@@ -50,5 +50,17 @@ design a semi-automatic machine which performs clean mopping indoors and has to 
 
 ## problem defination version 1.2:-
 design a semi-automatic Machine which mops the floor and is portable, user friendly and has to cost upto 3500/- has to work for minimum 30 min 
+
+### Establish Functions
+ table 5:Identified functions
+|SI.no|Functions|
+|-----|---------|
+|1|Machine should start|
+|2|machine should sense the obstacles|
+|3|Machine should collect the dust|
+|4|Machine should be controlled by remote|
+
+## problem defination version 1.3:-
+Design a semi-automatic machine  
  
 
