@@ -1,2 +1,3 @@
-|name|Branch|Address|
+|Name|Branch|Address|
 |----|------|-------|
+|Khushi|
