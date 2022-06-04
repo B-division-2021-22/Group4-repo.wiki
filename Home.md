@@ -28,8 +28,8 @@ table 2:Observation from literature survey
   table 3:Objectives indentified
 |SI.no|Objectives|
 |-----|----------|
-|1|machine should be Semi-automatic|
-|2|Machine should bee portable|
+|1|Machine should be Semi-automatic|
+|2|Machine should be portable|
 |3|Cloth or nappikn should be used as mopping material|
 |4|Machine should be User-friendly|
 
