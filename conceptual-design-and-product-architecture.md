@@ -33,8 +33,12 @@
 
 ### 2.6 Concept Generation
 2.6.1 concept 1
+![WhatsApp Image 2022-06-04 at 7 46 29 PM](https://user-images.githubusercontent.com/105427778/172010872-92c7a62b-025b-4ad7-8e1b-95ca2b7c28be.jpeg)
+
 
 2.6.2 concept 2
+![WhatsApp Image 2022-06-04 at 8 23 30 PM](https://user-images.githubusercontent.com/105427778/172010875-5949b4f5-4322-4bff-acd3-f2c74d9ca4f4.jpeg)
+
 
 2.6.3 concept 3
 
