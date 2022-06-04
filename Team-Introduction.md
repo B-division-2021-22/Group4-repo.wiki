@@ -1,3 +1,0 @@
-|Name|Branch|Address|
-|----|------|-------|
-|Khushi|
