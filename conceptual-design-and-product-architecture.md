@@ -9,4 +9,37 @@
 |3|Collection of dust|
 |4|It should clean the floor cleanly|
 |5|The start and stop should be in our control|
-|6|
+
+### 2.2 Function tree
+![image](https://user-images.githubusercontent.com/105427395/171991399-bad7128d-edfa-4421-9bf3-a211b9007c36.png)
+
+### 2.3 Function clustering
+![image](https://user-images.githubusercontent.com/105427395/171991399-bad7128d-edfa-4421-9bf3-a211b9007c36.png)
+
+### 2.3 Sub functions
+1.Working unit
+
+2.Processing unit
+
+3.Indication unit
+
+4.casing
+
+
+### 2.5 Establishing Means –Morphological Chart
+
+
+
+
+### 2.6 Concept Generation
+2.6.1 concept 1
+
+2.6.2 concept 2
+
+2.6.3 concept 3
+
+2.6.4 concept 4
+
+
+
+
