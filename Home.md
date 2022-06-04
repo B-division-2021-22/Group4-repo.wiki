@@ -8,7 +8,7 @@ Home automation industry,is in need of automated cleaning and sweeping machine w
 | 1|Do you need the machine to be wireless or wired?|wireless|Yes|-|-|
 | 2|Is the machine going to be used in indoors or outdoors?|indoor|yes|-|-|
 | 3|What kind of features do you need in it?|automatically moveable and long battery life|yes|-|-|
-| 4|Do you need the machine to do seeping as well as mopping?|only mopping|-|yes|-|
+| 4|Do you need the machine to do sweeping as well as mopping?|only mopping|-|yes|-|
 | 5|What must be the budget?|upto 3500|-|-|yes|
 | 6|What should be the colour?|anything is fine|yes|-|-|
 | 7|What should be the size?|10-12 inches|-|-|yes|
@@ -34,11 +34,11 @@ table 2:Observation from literature survey
 |4|Machine should be User-friendly|
 
 ### Problem defination version 1.1:-
-design a semi-automatic machine which performs clean mopping indoors and has to be portable
+Design a semi-automatic machine which performs clean mopping indoors and has to be portable
 
 
 ### Identify constraints
- teble 4:Identified constraints
+ Table 4:Identified constraints
 |SI.no|Constraints|
 |-----|-----------|
 |1|Machine should be light weight|
@@ -49,7 +49,7 @@ design a semi-automatic machine which performs clean mopping indoors and has to 
 |6|Machine should cost upto 3500/|
 
 ## problem defination version 1.2:-
-design a semi-automatic Machine which mops the floor and is portable, user friendly and has to cost upto 3500/- has to work for minimum 30 min 
+Design a semi-automatic Machine which mops the floor and is portable, user friendly and has to cost upto 3500/- has to work for minimum 30 min 
 
 ### Establish Functions
  table 5:Identified functions
